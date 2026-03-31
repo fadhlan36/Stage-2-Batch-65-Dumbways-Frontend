@@ -26,10 +26,6 @@ export default function Posts() {
                     Click to view post detail
                   </p>
                 </div>
-
-                <span className="text-sm font-mono text-muted-foreground">
-                  #{post.id}
-                </span>
               </div>
             </Link>
           ))}

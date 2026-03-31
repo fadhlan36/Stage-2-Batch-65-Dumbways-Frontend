@@ -1,9 +1,7 @@
 import { useParams } from "react-router-dom";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
   Card,
-  CardAction,
   CardDescription,
   CardFooter,
   CardHeader,
@@ -23,21 +21,10 @@ export default function PostDetail() {
             className="h-56 w-full object-cover"
           />
           <div className="absolute inset-0 bg-black/30" />
-
-          <div className="absolute top-4 right-4">
-            <Badge variant="secondary">Featured</Badge>
-          </div>
         </div>
 
         <CardHeader className="space-y-3">
-          <CardAction>
-            <span className="text-sm text-muted-foreground font-mono">
-              Post ID: {postId}
-            </span>
-          </CardAction>
-
           <CardTitle className="text-2xl font-bold">Post #{postId}</CardTitle>
-
           <CardDescription className="text-base leading-relaxed">
             This is a detailed view for post number {postId}. You can customize
             this section later with dynamic content from API or database.
