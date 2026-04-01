@@ -15,8 +15,8 @@ export default function ProductCard({
   image,
 }: ProductCardProps) {
   return (
-    <div className="group bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-lg transition duration-300">
-      <div className="bg-slate-100 p-4">
+    <div className="group bg-card text-card-foreground rounded-2xl border border-border overflow-hidden hover:shadow-lg transition duration-300">
+      <div className="bg-muted p-4">
         <img
           src={image}
           alt={name}
@@ -25,11 +25,8 @@ export default function ProductCard({
       </div>
 
       <div className="p-5">
-        <h2 className="text-base font-semibold text-slate-800 line-clamp-1 mb-2">
-          {name}
-        </h2>
-
-        <p className="text-lg font-bold text-slate-900 mb-4">{price}</p>
+        <h2 className="text-base font-semibold line-clamp-1 mb-2">{name}</h2>
+        <p className="text-lg font-bold mb-4">{price}</p>
 
         <Link to={`/products/${id}`}>
           <Button className="w-full rounded-xl">View Detail</Button>
